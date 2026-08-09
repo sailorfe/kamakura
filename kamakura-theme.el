@@ -537,6 +537,7 @@
 (defvar kamakura/export-targets
   '(("templates/palette.json" . "palette.json")
     ("templates/ansi.json" . "extras/ansi/kamakura.json")
+    ("templates/calibre.calibre-palette" . "extras/calibre/kamakura.calibre-palette")
     ("templates/foot.ini" "extras/foot/kamakura.ini" t)
     ("templates/mako" . "extras/mako/kamakura")
     ("templates/nvim.lua" . "extras/nvim/lua/kamakura.lua")
