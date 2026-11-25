@@ -14,98 +14,98 @@ endif
 
 " == ui ===========================
 
-hi Normal       guifg=#5d4c3b guibg=#f9f3e0 ctermfg=239 ctermbg=230
-hi NonText      guifg=#a99b88 ctermfg=138
-hi EndOfBuffer  guifg=#a99b88 ctermfg=138
-hi SpecialKey   guifg=#297f88 ctermfg=30
-hi ColorColumn  guibg=#f8efd2 ctermbg=230
-hi Cursor       guifg=#f9f3e0 guibg=#413324 ctermfg=230 ctermbg=236
-hi CursorLine   guibg=#f9e6c2 ctermbg=223 cterm=NONE gui=NONE
-hi CursorColumn guibg=#f9e6c2 ctermbg=223
-hi CursorLineNr guifg=#413324 guibg=#f9e6c2 ctermfg=236 ctermbg=223
-hi LineNr       guifg=#a99b88 ctermfg=138
-hi MatchParen   guifg=#413324 guibg=#f9e6c2 gui=bold ctermfg=236 ctermbg=223 cterm=bold
-hi SignColumn   guifg=#897c6b ctermbg=101 guibg=#f9e6c2 ctermbg=223
-hi FoldColumn   guifg=#d7c697 guibg=#ede9dd ctermfg=186 ctermbg=254
-hi Folded       guifg=#897c6b ctermfg=101 guibg=#f9e6c2 ctermbg=223
-hi Conceal      guifg=#a99b88 ctermbg=138 guibg=#f8efd2 ctermbg=230
-hi Visual       guibg=#dd6d76 guifg=#f9f3e0 ctermbg=168 ctermfg=230
-hi Search       guifg=#f9f3e0 guibg=#cd9e1d ctermfg=230 ctermbg=178
-hi IncSearch    guifg=#f9f3e0 guibg=#937abc ctermfg=230 ctermbg=103
-hi QuickFixLine guibg=#f9e6c2 ctermbg=223
-hi WildMenu     guifg=#f9f3e0 guibg=#5d4c3b ctermfg=230 ctermbg=239
-hi StatusLine       term=bold cterm=bold guifg=#413324 guibg=#f8efd2 ctermfg=236 ctermbg=230
-hi StatusLineNC     term=bold cterm=bold guifg=#a99b88 guibg=#f9f3e0 ctermfg=138 ctermbg=230
-hi StatusLineTerm   term=bold cterm=bold ctermfg=230 guibg=#37892d ctermbg=64
-hi StatusLineTermNC term=bold cterm=bold ctermfg=230 guibg=#127d06 ctermbg=28
-hi VertSplit        guifg=#f8efd2 guibg=#f9f3e0 ctermfg=230 ctermbg=230
-hi TabLine          guifg=#a99b88 guibg=#f8efd2 ctermfg=138 ctermbg=230
-hi TabLineSel       guifg=#413324 guibg=#f9e6c2 ctermfg=236 ctermbg=223
-hi ToolbarLine      guibg=#d7c697 ctermbg=186
-hi ToolbarButton    guibg=#897c6b ctermbg=101
-hi Pmenu        guifg=#5d4c3b guibg=#f8efd2 ctermfg=239 ctermbg=230
-hi PmenuSel     guifg=#f9f3e0 guibg=#937abc ctermfg=230 ctermbg=103
-hi PmenuSbar    guibg=#f9e6c2 ctermbg=223
-hi PmenuThumb   guibg=#d7c697 ctermbg=186
-hi ErrorMsg     guifg=#aa172a ctermfg=124 guibg=#f9f3e0 ctermfg=230
+hi Normal       guifg=#5d4c3c guibg=#faf3e0 ctermfg=239 ctermbg=230
+hi NonText      guifg=#a99c89 ctermfg=144
+hi EndOfBuffer  guifg=#a99c89 ctermfg=144
+hi SpecialKey   guifg=#2a7f89 ctermfg=30
+hi ColorColumn  guibg=#f9f0d2 ctermbg=230
+hi Cursor       guifg=#faf3e0 guibg=#413325 ctermfg=230 ctermbg=236
+hi CursorLine   guibg=#f9e7c3 ctermbg=223 cterm=NONE gui=NONE
+hi CursorColumn guibg=#f9e7c3 ctermbg=223
+hi CursorLineNr guifg=#413325 guibg=#f9e7c3 ctermfg=236 ctermbg=223
+hi LineNr       guifg=#a99c89 ctermfg=144
+hi MatchParen   guifg=#413325 guibg=#f9e7c3 gui=bold ctermfg=236 ctermbg=223 cterm=bold
+hi SignColumn   guifg=#897d6c ctermbg=101 guibg=#f9e7c3 ctermbg=223
+hi FoldColumn   guifg=#d8c797 guibg=#ede9de ctermfg=186 ctermbg=254
+hi Folded       guifg=#897d6c ctermfg=101 guibg=#f9e7c3 ctermbg=223
+hi Conceal      guifg=#a99c89 ctermbg=144 guibg=#f9f0d2 ctermbg=230
+hi Visual       guibg=#de6e77 guifg=#faf3e0 ctermbg=168 ctermfg=230
+hi Search       guifg=#faf3e0 guibg=#cd9e1d ctermfg=230 ctermbg=178
+hi IncSearch    guifg=#faf3e0 guibg=#947bbc ctermfg=230 ctermbg=103
+hi QuickFixLine guibg=#f9e7c3 ctermbg=223
+hi WildMenu     guifg=#faf3e0 guibg=#5d4c3c ctermfg=230 ctermbg=239
+hi StatusLine       term=bold cterm=bold guifg=#413325 guibg=#f9f0d2 ctermfg=236 ctermbg=230
+hi StatusLineNC     term=bold cterm=bold guifg=#a99c89 guibg=#faf3e0 ctermfg=144 ctermbg=230
+hi StatusLineTerm   term=bold cterm=bold ctermfg=230 guibg=#378a2e ctermbg=64
+hi StatusLineTermNC term=bold cterm=bold ctermfg=230 guibg=#137e07 ctermbg=28
+hi VertSplit        guifg=#f9f0d2 guibg=#faf3e0 ctermfg=230 ctermbg=230
+hi TabLine          guifg=#a99c89 guibg=#f9f0d2 ctermfg=144 ctermbg=230
+hi TabLineSel       guifg=#413325 guibg=#f9e7c3 ctermfg=236 ctermbg=223
+hi ToolbarLine      guibg=#d8c797 ctermbg=186
+hi ToolbarButton    guibg=#897d6c ctermbg=101
+hi Pmenu        guifg=#5d4c3c guibg=#f9f0d2 ctermfg=239 ctermbg=230
+hi PmenuSel     guifg=#faf3e0 guibg=#947bbc ctermfg=230 ctermbg=103
+hi PmenuSbar    guibg=#f9e7c3 ctermbg=223
+hi PmenuThumb   guibg=#d8c797 ctermbg=186
+hi ErrorMsg     guifg=#ab172b ctermfg=124 guibg=#faf3e0 ctermfg=230
 hi WarningMsg   guifg=#cd9e1d ctermfg=178
-hi ModeMsg      guifg=#937abc ctermfg=103
-hi MoreMsg      guifg=#297f88 ctermfg=30
-hi Question     guifg=#937abc ctermfg=103
-hi Directory    guifg=#937abc ctermfg=103
+hi ModeMsg      guifg=#947bbc ctermfg=103
+hi MoreMsg      guifg=#2a7f89 ctermfg=30
+hi Question     guifg=#947bbc ctermfg=103
+hi Directory    guifg=#947bbc ctermfg=103
 
 " == syntax =======================
 
-hi Comment      guifg=#897c6b gui=italic ctermfg=101 cterm=italic
+hi Comment      guifg=#897d6c gui=italic ctermfg=101 cterm=italic
 hi Constant     guifg=#cd9e1d ctermfg=178
-hi String       guifg=#37892d ctermfg=64
-hi Identifier   guifg=#297f88 ctermfg=30
-hi Function     guifg=#937abc ctermfg=103
-hi Statement    guifg=#dd6d76 gui=bold ctermfg=168 cterm=bold
-hi PreProc      guifg=#dd6d76 ctermfg=168
+hi String       guifg=#378a2e ctermfg=64
+hi Identifier   guifg=#2a7f89 ctermfg=30
+hi Function     guifg=#947bbc ctermfg=103
+hi Statement    guifg=#de6e77 gui=bold ctermfg=168 cterm=bold
+hi PreProc      guifg=#de6e77 ctermfg=168
 hi Type         guifg=#cd9e1d ctermfg=178
-hi Special      guifg=#937abc ctermfg=103
-hi Underlined   guifg=#937abc gui=underline ctermfg=103 cterm=underline
-hi Title        guifg=#297f88 gui=bold cterm=bold term=bold ctermfg=30
-hi Todo         guifg=#f9f3e0 guibg=#cd9e1d ctermfg=230 ctermbg=178
-hi Error        guibg=#aa172a ctermfg=230 ctermbg=124 cterm=bold
+hi Special      guifg=#947bbc ctermfg=103
+hi Underlined   guifg=#947bbc gui=underline ctermfg=103 cterm=underline
+hi Title        guifg=#2a7f89 gui=bold cterm=bold term=bold ctermfg=30
+hi Todo         guifg=#faf3e0 guibg=#cd9e1d ctermfg=230 ctermbg=178
+hi Error        guibg=#ab172b ctermfg=230 ctermbg=124 cterm=bold
 
 " == diff =========================
 
-hi DiffAdd      guibg=#37892d ctermbg=64 guifg=#f9f3e0 ctermfg=230
-hi DiffChange   guibg=#cd9e1d ctermbg=178 guifg=#f9f3e0 ctermfg=230
-hi DiffDelete   guibg=#aa172a ctermbg=124 guifg=#f9f3e0 ctermfg=230
-hi DiffText     guibg=#937abc ctermbg=103 guifg=#f9f3e0 ctermfg=230
+hi DiffAdd      guibg=#378a2e ctermbg=64 guifg=#faf3e0 ctermfg=230
+hi DiffChange   guibg=#cd9e1d ctermbg=178 guifg=#faf3e0 ctermfg=230
+hi DiffDelete   guibg=#ab172b ctermbg=124 guifg=#faf3e0 ctermfg=230
+hi DiffText     guibg=#947bbc ctermbg=103 guifg=#faf3e0 ctermfg=230
 
 " == spell ========================
 
-hi SpellBad     guifg=#aa172a ctermfg=124 gui=underline
+hi SpellBad     guifg=#ab172b ctermfg=124 gui=underline
 hi SpellCap     guifg=#cd9e1d ctermfg=178 gui=underline
-hi SpellLocal   guifg=#37892d ctermfg=64 gui=underline
-hi SpellRare    guifg=#937abc ctermfg=103 gui=underline
+hi SpellLocal   guifg=#378a2e ctermfg=64 gui=underline
+hi SpellRare    guifg=#947bbc ctermfg=103 gui=underline
 
 " == term =========================
 
 let g:terminal_ansi_colors = [
-      \ '#ede9dd', '#aa172a', '#37892d', '#cd9e1d',
-      \ '#937abc', '#dd6d76', '#297f88', '#5d4c3b',
-      \ '#dcd4c5', '#8e0013', '#127d06', '#a9800d',
-      \ '#7b659e', '#c94f59', '#00727f', '#413324'
+      \ '#ede9de', '#ab172b', '#378a2e', '#cd9e1d',
+      \ '#947bbc', '#de6e77', '#2a7f89', '#5d4c3c',
+      \ '#ddd5c6', '#8f0013', '#137e07', '#aa800e',
+      \ '#7b659f', '#c94f5a', '#00737f', '#413325'
       \ ]
 
-let g:terminal_color_0  = '#ede9dd'
-let g:terminal_color_1  = '#aa172a'
-let g:terminal_color_2  = '#37892d'
+let g:terminal_color_0  = '#ede9de'
+let g:terminal_color_1  = '#ab172b'
+let g:terminal_color_2  = '#378a2e'
 let g:terminal_color_3  = '#cd9e1d'
-let g:terminal_color_4  = '#937abc'
-let g:terminal_color_5  = '#dd6d76'
-let g:terminal_color_6  = '#297f88'
-let g:terminal_color_7  = '#5d4c3b'
-let g:terminal_color_8  = '#dcd4c5'
-let g:terminal_color_9  = '#8e0013'
-let g:terminal_color_10 = '#127d06'
-let g:terminal_color_11 = '#a9800d'
-let g:terminal_color_12 = '#7b659e'
-let g:terminal_color_13 = '#c94f59'
-let g:terminal_color_14 = '#00727f'
-let g:terminal_color_15 = '#413324'
+let g:terminal_color_4  = '#947bbc'
+let g:terminal_color_5  = '#de6e77'
+let g:terminal_color_6  = '#2a7f89'
+let g:terminal_color_7  = '#5d4c3c'
+let g:terminal_color_8  = '#ddd5c6'
+let g:terminal_color_9  = '#8f0013'
+let g:terminal_color_10 = '#137e07'
+let g:terminal_color_11 = '#aa800e'
+let g:terminal_color_12 = '#7b659f'
+let g:terminal_color_13 = '#c94f5a'
+let g:terminal_color_14 = '#00737f'
+let g:terminal_color_15 = '#413325'

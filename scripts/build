@@ -1,3 +1,5 @@
 #!/usr/bin/env bash
 
-emacs --batch -l kamakura-theme.el -f kamakura/export-all
+emacs --batch -l kamakura-ultramarine.el -f kamakura/export-extra
+
+emacs --batch -l kamakura-ultramarine.el -f kamakura/export-standalone
