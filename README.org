@@ -2,7 +2,7 @@
 
 * kamakura
 
-a light emacs theme inspired by /the elusive samurai 逃げ上手の若君/ [[https://www.youtube.com/watch?v=Dgj69Vqr120][season 2 opening]] with support for [[https://orgmode.org][org-mode]], [[https://github.com/jrblevin/markdown-mode][markdown-mode]], [[https://github.com/minad/corfu][corfu]], and [[https://github.com/akermu/emacs-libvterm][vterm]].
+a light emacs theme inspired by /the elusive samurai 逃げ上手の若君/ [[https://www.youtube.com/watch?v=Dgj69Vqr120][season 2 opening]] with support for [[https://orgmode.org][org-mode]], [[https://github.com/jrblevin/markdown-mode][markdown-mode]], [[https://github.com/minad/corfu][corfu]], and [[https://github.com/akermu/emacs-libvterm][vterm]]. built with [[https://codeberg.org/sailorfe/ultramarine][ultramarine]].
 
 [[file:grim.png]]
 
@@ -71,7 +71,7 @@ external ports are automatically generated from templates using ={{variable}}= p
 1. add a file to =templates/=.
 2. edit =kamakura/export-targets= at the bottom of [[file:kamakura-ultramarine.el][kamakura-ultramarine.el]] to include a list like =("templates/INPUT-FILE" . "extras/$APP/OUTPUT-FILE")=.
 3. run [[file:scripts/build][./scripts/build]] and [[file:scripts/test][./scripts/test]]. test your build directly in the target application and repeat as needed.
-4. [[https://codeberg.org/sailorfe/kamakura/pulls][open a pull request]] committing your *template file*, *kamakura-theme.el* and *your new extra* with a commit message like =feat(extra): add $APP=.
+4. [[https://codeberg.org/sailorfe/kamakura/pulls][open a pull request]] committing your *template file*, *kamakura-ultramarine.el* and *your new extra* with a commit message like =feat(extra): add $APP=.
 
 ** license
 
