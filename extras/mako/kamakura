@@ -1,12 +1,12 @@
-background-color=#f9f3e0
-text-color=#5d4c3b
-progress-color=over #dcd4c5
+background-color=#faf3e0
+text-color=#5d4c3c
+progress-color=over #ddd5c6
 
 [urgency=normal]
 border-color=#cd9e1d
 
 [urgency=low]
-border-color=#937abc
+border-color=#947bbc
 
 [urgency=critical]
-border-color=#aa172a
+border-color=#ab172b
