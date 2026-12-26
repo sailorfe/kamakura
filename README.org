@@ -1,5 +1,3 @@
-[[file:colors.png]]
-
 * kamakura
 
 a light emacs theme inspired by /the elusive samurai 逃げ上手の若君/ [[https://www.youtube.com/watch?v=Dgj69Vqr120][season 2 opening]] with support for [[https://orgmode.org][org-mode]], [[https://github.com/jrblevin/markdown-mode][markdown-mode]], [[https://github.com/minad/corfu][corfu]], and [[https://github.com/akermu/emacs-libvterm][vterm]]. built with [[https://codeberg.org/sailorfe/ultramarine][ultramarine]].
