@@ -18,9 +18,9 @@ local colors = {
 	hojo = "#7b659f",
 	mochizuki = "#c94f5a",
 	kami = "#00737f",
-	low = "#ede9de",
-	med = "#ddd5c6",
-	high = "#d8c797",
+	low = "#f5edd6",
+	med = "#efdab3",
+	high = "#eacf86",
 }
 
 local highlights = {
